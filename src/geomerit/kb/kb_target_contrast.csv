@@ -1,0 +1,28 @@
+target,method,contrast,contrast_low,contrast_high,physical_basis,value_type
+groundwater,ERT,0.95,0.85,1.00,Pore-fluid salinity and saturation control bulk resistivity; direct galvanic sensitivity to conductive plumes.,expert-assigned
+groundwater,TEM,0.90,0.80,1.00,Inductive sensitivity to conductive layers; suited to conductive aquifers and saline interfaces at depth.,expert-assigned
+groundwater,Induced_Polarization,0.75,0.65,0.85,Chargeability adds clay and contaminant discrimination to resistivity.,expert-assigned
+groundwater,Seismic_Refraction,0.70,0.60,0.80,The water table produces a P-wave velocity increase; little sensitivity to salinity.,expert-assigned
+groundwater,Self_Potential,0.55,0.45,0.65,Streaming and redox potentials relate to groundwater flow and contaminant fronts; mainly qualitative.,expert-assigned
+groundwater,GPR,0.30,0.20,0.40,Water-table reflection possible in resistive sand; strong attenuation in conductive or clay-rich ground.,expert-assigned
+groundwater,Gravity,0.20,0.10,0.30,Small density change with saturation; mainly useful for basin geometry.,expert-assigned
+groundwater,Magnetometry,0.15,0.05,0.25,No direct magnetic contrast from pore water; only indirect structural information.,expert-assigned
+groundwater,Radiometric,0.05,0.00,0.15,Surface measurement with no sensitivity to groundwater at depth.,expert-assigned
+void,GPR,0.90,0.80,1.00,Strong dielectric contrast and diffraction from air- or water-filled cavities in resistive host rock.,expert-assigned
+void,Gravity,0.85,0.75,0.95,Density deficit gives a direct negative anomaly whose amplitude decays with depth.,expert-assigned
+void,ERT,0.80,0.70,0.90,Air-filled voids are resistive and water- or clay-filled voids conductive relative to the host.,expert-assigned
+void,Seismic_Refraction,0.70,0.60,0.80,Velocity lows and delays over cavities and loosened zones; limited by hidden-layer effects.,expert-assigned
+void,TEM,0.40,0.30,0.50,Detects conductive water- or clay-filled voids but not resistive air-filled voids.,expert-assigned
+void,Induced_Polarization,0.35,0.25,0.45,"Indirect, through the chargeability of clay infill.",expert-assigned
+void,Magnetometry,0.30,0.20,0.40,Weak and indirect unless the infill or host rock is magnetic.,expert-assigned
+void,Self_Potential,0.25,0.15,0.35,"Indirect, through flow-related potentials around karst conduits.",expert-assigned
+void,Radiometric,0.05,0.00,0.15,Surface measurement only.,expert-assigned
+archaeology,GPR,0.92,0.82,1.00,"High-resolution imaging of walls, floors and cavities in resistive soils.",expert-assigned
+archaeology,Magnetometry,0.90,0.80,1.00,"Thermoremanent and induced magnetization of fired features, ditch fills and ferrous objects.",expert-assigned
+archaeology,ERT,0.75,0.65,0.85,"Resistivity contrast of masonry, voids and ditch fills.",expert-assigned
+archaeology,Radiometric,0.45,0.35,0.55,Radioelement contrast of surface soils and construction materials; surface only.,expert-assigned
+archaeology,Induced_Polarization,0.45,0.35,0.55,"Chargeability of ash, charcoal and metal-rich layers.",expert-assigned
+archaeology,Self_Potential,0.30,0.20,0.40,Weak and indirect.,expert-assigned
+archaeology,Gravity,0.25,0.15,0.35,Small density contrast of shallow features; microgravity used for crypts and chambers.,expert-assigned
+archaeology,Seismic_Refraction,0.25,0.15,0.35,Limited resolution for small shallow features.,expert-assigned
+archaeology,TEM,0.20,0.10,0.30,Minimum depth and loop size limit near-surface resolution.,expert-assigned

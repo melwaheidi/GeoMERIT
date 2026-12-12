@@ -1,0 +1,9 @@
+criterion,entropy_e,diversification_d,entropy_weight,fixed_weight
+physical_contrast,0.9485,0.0515,0.215,0.4
+data_quality,0.9829,0.0171,0.071,0.3
+cost,0.919,0.081,0.339,0.2
+effort,0.9104,0.0896,0.375,0.1
+
+agreement,top1_pct,top3_pct,,
+fixed,45.5,81.8,,
+entropy,22.7,54.5,,

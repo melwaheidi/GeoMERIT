@@ -1,0 +1,5 @@
+profile,w_physical_contrast,w_data_quality,w_cost,w_effort,top1,top3,n,first_ranked
+physics_led,0.4,0.3,0.2,0.1,10,18,22,ERT:10;GPR:10;TEM:1;Magnetometry:1
+budget_limited,0.3,0.2,0.4,0.1,11,15,22,ERT:7;GPR:6;Magnetometry:5;Self_Potential:3;TEM:1
+time_limited,0.3,0.2,0.1,0.4,10,15,22,ERT:6;Magnetometry:6;GPR:5;Self_Potential:4;TEM:1
+equal,0.25,0.25,0.25,0.25,11,15,22,ERT:6;GPR:6;Magnetometry:5;Self_Potential:4;TEM:1

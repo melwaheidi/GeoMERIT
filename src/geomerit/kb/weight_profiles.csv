@@ -1,0 +1,5 @@
+profile,physical_contrast,data_quality,cost,effort,description
+physics_led,0.40,0.30,0.20,0.10,"Default. Detection is a precondition for any useful survey, so the physical basis comes first and practical constraints last."
+budget_limited,0.30,0.20,0.40,0.10,"Illustrative profile for projects in which the budget is the main constraint."
+time_limited,0.30,0.20,0.10,0.40,"Illustrative profile for projects in which the schedule is the main constraint."
+equal,0.25,0.25,0.25,0.25,"Reference profile with no preference between criteria."

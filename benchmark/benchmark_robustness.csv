@@ -1,0 +1,23 @@
+case_id,target_class,deployed,base_top1,freq_top1_inputs,freq_top3_inputs,freq_top1_inputs_contrast,freq_top3_inputs_contrast,stability
+BM-01,groundwater,ERT,True,1.0,1.0,1.0,1.0,stable match
+BM-02,groundwater,ERT,True,1.0,1.0,1.0,1.0,stable match
+BM-03,groundwater,ERT,True,1.0,1.0,0.999,1.0,stable match
+BM-04,groundwater,ERT,True,1.0,1.0,1.0,1.0,stable match
+BM-05,groundwater,TEM,True,0.776,1.0,0.783,1.0,sensitive
+BM-06,groundwater,TEM,False,0.284,1.0,0.3,1.0,sensitive
+BM-07,groundwater,Induced_Polarization,False,0.0,0.464,0.0,0.524,stable mismatch
+BM-08,groundwater,Self_Potential,False,0.0,0.88,0.082,0.833,stable mismatch
+BM-09,groundwater,Seismic_Refraction,False,0.0,0.113,0.0,0.244,stable mismatch
+BM-10,void,Gravity,False,0.0,0.526,0.0,0.606,stable mismatch
+BM-11,void,Gravity,False,0.0,0.918,0.0,0.766,stable mismatch
+BM-12,void,Gravity,False,0.0,0.362,0.0,0.317,stable mismatch
+BM-13,void,GPR,True,1.0,1.0,0.996,1.0,stable match
+BM-14,void,GPR,True,1.0,1.0,0.974,1.0,stable match
+BM-15,void,Seismic_Refraction,False,0.0,0.14,0.0,0.257,stable mismatch
+BM-16,void,ERT,True,1.0,1.0,0.999,1.0,stable match
+BM-17,archaeology,Magnetometry,False,0.244,1.0,0.406,1.0,sensitive
+BM-18,archaeology,Magnetometry,False,0.359,1.0,0.464,1.0,sensitive
+BM-19,archaeology,GPR,True,1.0,1.0,0.862,1.0,stable match
+BM-20,archaeology,GPR,True,1.0,1.0,0.852,1.0,stable match
+BM-21,archaeology,Radiometric,False,0.0,0.0,0.0,0.0,stable mismatch
+BM-22,archaeology,ERT,False,0.0,1.0,0.0,1.0,stable mismatch

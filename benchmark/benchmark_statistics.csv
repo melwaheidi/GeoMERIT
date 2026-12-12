@@ -1,0 +1,8 @@
+metric,hits,rate_pct,ci_low_pct,ci_high_pct,chance_adjusted_hit_rate
+top1,10,45.5,27.3,63.6,0.386
+top3,18,81.8,63.6,95.5,0.727
+any_acquired_top1,12,54.5,31.8,72.7,0.489
+any_acquired_top3,19,86.4,72.7,100.0,0.795
+baseline_top1,9,40.9,22.7,59.1,0.335
+baseline_top3,16,72.7,54.5,90.9,0.591
+cohens_kappa_top1,,0.305,0.11,0.513,

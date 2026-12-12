@@ -1,0 +1,10 @@
+case_id,target_class,deployed,top1,rank_of_deployed,freq_top3_inputs,category
+BM-07,groundwater,Induced_Polarization,ERT,3,0.464,matrix
+BM-08,groundwater,Self_Potential,ERT,3,0.88,matrix
+BM-09,groundwater,Seismic_Refraction,ERT,4,0.113,scope
+BM-10,void,Gravity,GPR,3,0.526,matrix
+BM-11,void,Gravity,ERT,2,0.918,operational
+BM-12,void,Gravity,GPR,6,0.362,matrix
+BM-15,void,Seismic_Refraction,GPR,4,0.14,scope
+BM-21,archaeology,Radiometric,Magnetometry,9,0.0,scope
+BM-22,archaeology,ERT,GPR,3,1.0,matrix

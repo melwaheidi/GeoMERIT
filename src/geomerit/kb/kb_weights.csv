@@ -1,0 +1,5 @@
+criterion,weight,description
+physical_contrast,0.40,Physical basis for detecting the stated target at the site
+data_quality,0.30,Expected signal-to-noise and resolution of the target image under site conditions
+cost,0.20,Indicative survey cost relative to the budget
+effort,0.10,Indicative acquisition and processing time relative to the schedule

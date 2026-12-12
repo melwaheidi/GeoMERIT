@@ -1,0 +1,11 @@
+first_ranked \ deployed,ERT,GPR,Gravity,Induced_Polarization,Magnetometry,Radiometric,Seismic_Refraction,Self_Potential,TEM,total
+ERT,5,0,1,1,0,0,1,1,1,10
+GPR,1,4,2,0,2,0,1,0,0,10
+Gravity,0,0,0,0,0,0,0,0,0,0
+Induced_Polarization,0,0,0,0,0,0,0,0,0,0
+Magnetometry,0,0,0,0,0,1,0,0,0,1
+Radiometric,0,0,0,0,0,0,0,0,0,0
+Seismic_Refraction,0,0,0,0,0,0,0,0,0,0
+Self_Potential,0,0,0,0,0,0,0,0,0,0
+TEM,0,0,0,0,0,0,0,0,1,1
+total,6,4,3,1,2,1,2,1,2,22

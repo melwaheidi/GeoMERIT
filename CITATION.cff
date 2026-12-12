@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "GeoMERIT: an open-source Python tool for transparent ranking of near-surface geophysical methods"
+message: "If you use this software, please cite it using the metadata below."
+type: software
+authors:
+  - given-names: Mahmoud M.
+    family-names: Elwaheidi
+    email: melwaheidi@ksu.edu.sa
+    affiliation: "Department of Geology and Geophysics, College of Science, King Saud University, Riyadh, Saudi Arabia"
+    orcid: "https://orcid.org/0000-0003-4863-3184"
+repository-code: "https://github.com/melwaheidi/GeoMERIT"
+doi: "10.5281/zenodo.25125953"
+abstract: >-
+  GeoMERIT ranks near-surface geophysical methods for a stated investigation
+  target using an explicit, editable knowledge base and a transparent weighted
+  sum of physical-property contrast, data quality at the target, cost and
+  time. It reports a criterion-by-criterion breakdown of every score, accepts
+  survey-specific overrides and named weight profiles, and reports rank
+  frequencies under stated perturbations of the inputs and contrast values.
+keywords:
+  - near-surface geophysics
+  - geophysical method selection
+  - multi-criteria decision analysis
+  - geophysics education
+  - Python
+license: MIT
+version: 2.0.0
+date-released: "2026-12-12"

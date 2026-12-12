@@ -1,0 +1,5 @@
+analysis,metric,mean_pct,p5_pct,p50_pct,p95_pct,n
+unconstrained,top1,35.9,4.5,45.5,54.5,5000
+unconstrained,top3,63.2,36.4,68.2,81.8,5000
+order_preserving,top1,48.1,45.5,45.5,54.5,5000
+order_preserving,top3,78.3,77.3,77.3,81.8,5000

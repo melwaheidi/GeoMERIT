@@ -1,0 +1,23 @@
+case_id,target_class,deployed,methods_acquired,depth_status,ground_truth_type,top1,second,third,top1_match,top3_match,rank_of_deployed,any_acquired_top1,any_acquired_top3,top1_baseline,top1_match_baseline,top3_match_baseline,score_top1,score_deployed
+BM-01,groundwater,ERT,ERT,reported,none independent of the method,ERT,Induced_Polarization,TEM,True,True,1,True,True,ERT,True,True,78.61,78.61
+BM-02,groundwater,ERT,ERT,reported,independent,ERT,Self_Potential,Induced_Polarization,True,True,1,True,True,ERT,True,True,78.61,78.61
+BM-03,groundwater,ERT,ERT,reported,independent,ERT,Induced_Polarization,TEM,True,True,1,True,True,GPR,False,True,87.95,87.95
+BM-04,groundwater,ERT,ERT,reported,independent,ERT,TEM,Induced_Polarization,True,True,1,True,True,GPR,False,True,80.52,80.52
+BM-05,groundwater,TEM,TEM,reported,none independent of the method,TEM,ERT,Gravity,True,True,1,True,True,TEM,True,True,65.4,65.4
+BM-06,groundwater,TEM,TEM,estimated (typical value for the setting),none independent of the method,ERT,TEM,Seismic_Refraction,False,True,2,False,True,ERT,False,True,78.61,65.4
+BM-07,groundwater,Induced_Polarization,Induced_Polarization,estimated (typical value for the setting),independent,ERT,Self_Potential,Induced_Polarization,False,True,3,False,True,GPR,False,False,72.85,58.11
+BM-08,groundwater,Self_Potential,Self_Potential,estimated (typical value for the setting),none independent of the method,ERT,TEM,Self_Potential,False,True,3,False,True,Self_Potential,True,True,67.28,62.25
+BM-09,groundwater,Seismic_Refraction,Seismic_Refraction,reported,independent,ERT,TEM,Induced_Polarization,False,False,4,False,False,Magnetometry,False,True,67.28,57.28
+BM-10,void,Gravity,Gravity,estimated from context,context or multi-method consistency,GPR,ERT,Gravity,False,True,3,False,True,GPR,False,False,83.01,63.43
+BM-11,void,Gravity,Gravity,reported,independent,ERT,Gravity,Magnetometry,False,True,2,False,True,ERT,False,False,70.45,53.55
+BM-12,void,Gravity,Gravity,reported,independent,GPR,ERT,Magnetometry,False,False,6,False,False,GPR,False,False,75.51,44.54
+BM-13,void,GPR,GPR,estimated (typical value for the setting),none independent of the method,GPR,ERT,Gravity,True,True,1,True,True,GPR,True,True,79.28,79.28
+BM-14,void,GPR,ERT;GPR,estimated (typical value for the setting),context or multi-method consistency,GPR,ERT,Gravity,True,True,1,True,True,GPR,True,True,80.0,80.0
+BM-15,void,Seismic_Refraction,Seismic_Refraction;ERT,estimated (typical value for the setting),context or multi-method consistency,GPR,ERT,Gravity,False,False,4,False,True,GPR,False,False,84.86,61.73
+BM-16,void,ERT,ERT,estimated (typical value for the setting),independent,ERT,Gravity,Magnetometry,True,True,1,True,True,ERT,True,True,66.85,66.85
+BM-17,archaeology,Magnetometry,Magnetometry;GPR,estimated (typical value for the setting),none independent of the method,GPR,Magnetometry,ERT,False,True,2,True,True,GPR,False,True,70.89,70.15
+BM-18,archaeology,Magnetometry,Magnetometry;GPR,estimated (typical value for the setting),context or multi-method consistency,GPR,Magnetometry,ERT,False,True,2,True,True,GPR,False,True,70.26,70.15
+BM-19,archaeology,GPR,GPR;ERT;Magnetometry,reported,context or multi-method consistency,GPR,Magnetometry,ERT,True,True,1,True,True,GPR,True,True,87.06,87.06
+BM-20,archaeology,GPR,Magnetometry;GPR,estimated (typical value for the setting),context or multi-method consistency,GPR,Magnetometry,ERT,True,True,1,True,True,GPR,True,True,80.06,80.06
+BM-21,archaeology,Radiometric,Radiometric,representative value for the method,context or multi-method consistency,Magnetometry,GPR,ERT,False,False,9,False,False,GPR,False,False,72.73,9.53
+BM-22,archaeology,ERT,ERT,estimated (typical value for the setting),independent,GPR,Magnetometry,ERT,False,True,3,False,True,GPR,False,True,80.06,68.89
