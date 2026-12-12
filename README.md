@@ -15,6 +15,7 @@ survey design.
   of Science, King Saud University, Riyadh, Saudi Arabia
   (melwaheidi@ksu.edu.sa; ORCID 0000-0003-4863-3184)
 - Licence: MIT (see `LICENSE.txt`)
+- Archived version (v2.0.0): https://doi.org/10.5281/zenodo.25125953
 
 ## What it does
 
